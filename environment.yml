@@ -1,0 +1,16 @@
+name: e57-edit
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - jupyterlab
+  - plotly
+  - numpy
+  - pillow
+  - scipy
+  - tqdm
+  - pip
+  - pip:
+      - pye57
+      - py360convert
