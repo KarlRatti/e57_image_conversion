@@ -10,7 +10,7 @@ Run these commands from the project directory.
 
 ```sh
 conda env create -f environment.yml
-conda activate e57-edit
+conda activate e57_image_conversion
 ```
 
 ## Update the Conda environment
@@ -18,22 +18,22 @@ conda activate e57-edit
 After changing `environment.yml`, run this command from the project directory.
 
 ```sh
-conda env update -n e57-edit -f environment.yml --prune
+conda env update -n e57_image_conversion -f environment.yml --prune
 ```
 
 `--prune` removes Conda packages that the environment specification no longer requires.
 
 ## Remove the Conda environment
 
-If `e57-edit` is active, run `conda deactivate` first. Then remove the environment.
+If `e57_image_conversion` is active, run `conda deactivate` first. Then remove the environment.
 
 ```sh
-conda env remove -n e57-edit
+conda env remove -n e57_image_conversion
 ```
 
 ## Convert E57 files
 
-With the `e57-edit` environment active, pass a single file or a directory.
+With the `e57_image_conversion` environment active, pass a single file or a directory.
 
 ```sh
 python main.py -i "data/Setup 001.e57"

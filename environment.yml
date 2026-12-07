@@ -1,4 +1,4 @@
-name: e57-edit
+name: e57_image_conversion
 channels:
   - conda-forge
   - nodefaults
