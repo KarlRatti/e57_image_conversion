@@ -1,8 +1,22 @@
 # e57_image_conversion
 
-The converter replaces the six embedded 90° camera views of a cubemap with a
-360° × 180° equirectangular panorama. The output E57 file contains the original
+Tthis converter replaces the six embedded 90° camera views of a cubemap with a
+360° × 180° equirectangular panorama within an E57 file. The output E57 file contains the original
 point cloud and stores the panorama as a `sphericalRepresentation`.
+
+## Example
+
+Six input camera views.
+
+![Six cubemap camera views](img/cube_panorama.png)
+
+The equirectangular panorama, with colored camera boundaries.
+
+![Equirectangular panorama](img/equi_panorama.png)
+
+Camera rig and panorama sphere in 3D.
+
+![Camera rig and panorama sphere](img/comparison.png)
 
 ## Create the Conda environment
 
@@ -36,13 +50,13 @@ conda env remove -n e57_image_conversion
 With the `e57_image_conversion` environment active, pass a single file or a directory.
 
 ```sh
-python main.py -i "data/Setup 001.e57"
+python main.py -i "data/sample.e57"
 python main.py -i data
 python main.py -i data -o output
 ```
 
 By default, the converter writes the output beside the input file. For example,
-`Setup 001.e57` becomes `Setup 001_equi.e57`. In directory mode, the converter
+`sample.e57` becomes `sample_equi.e57`. In directory mode, the converter
 processes E57 files directly in the specified directory and skips existing
 `*_equi.e57` files. A successful rerun replaces the output file of the same name.
 
