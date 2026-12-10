@@ -8,11 +8,11 @@ point cloud and stores the panorama as a `sphericalRepresentation`.
 
 Six input camera views.
 
-![Six cubemap camera views](img/cube_panorama.png)
+![Six cubemap camera views](img/cube_panorama.jpg)
 
 The equirectangular panorama, with colored camera boundaries.
 
-![Equirectangular panorama](img/equi_panorama.png)
+![Equirectangular panorama](img/equi_panorama.jpg)
 
 Camera rig and panorama sphere in 3D.
 
